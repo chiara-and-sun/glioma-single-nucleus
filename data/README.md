@@ -1,0 +1,1 @@
+Download GSE326221 from https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE326221 and arrange the 10X files (matrix, features, barcodes) in `data/GSE326221_RAW/NL01-1/` and `data/GSE326221_RAW/NL01-2/`. Install Seurat v5 and Azimuth with the human cortex reference available (https://satijalab.github.io/azimuth/).
